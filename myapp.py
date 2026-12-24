@@ -1,7 +1,7 @@
 import streamlit as st
 st.set_page_config(
     page_title="Tution",
-    page_icon="blob:https://chatgpt.com/a19da2a9-2bec-4968-99c0-70bde2d401e1",
+    page_icon="😍",
     layout="wide"
 )
 
@@ -30,7 +30,9 @@ with tab1:
     a1,a2,a3=st.columns(3)
     with a3:
         st.write("Shital maam == English")
-    st.image("classroom.png",width=700)
+    st.video("https://youtu.be/uFkA9H7cb1Y?si=ppMEQkDdfDK5KIbz")
+    
+    
 with tab2:
     st.header("Perks of joining our tuition class")
     st.subheader("We provide the following perks to our students")
@@ -41,4 +43,11 @@ with tab2:
         st.write("olympiad training")
     with col3:
         st.write("more than 25 years of experience")
-    
+with tab3:
+    st.header("Contact us")
+    email=st.text_input("Enter your email")
+    phonenumber=st.number_input("Enter your phone number")
+    if st.button("Submit"):
+        st.success("Thank you for contacting us. We will reach out to you soon.")
+    else:
+        st.error("Please fill in your contact details and click submit.")
